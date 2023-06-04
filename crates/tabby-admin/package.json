@@ -12,8 +12,8 @@
     "url": "https://github.com/themesberg/flowbite-react-admin-dashboard.git"
   },
   "scripts": {
-    "build": "yarn typecheck && vite build",
-    "dev": "vite --host",
+    "build": "node init && yarn typecheck && vite build",
+    "dev": "node init && vite --host",
     "format": "prettier --check --ignore-path .gitignore --write .",
     "lint": "eslint --ignore-path .gitignore .",
     "preview": "vite preview --host",
