@@ -14,8 +14,8 @@
     "@craco/craco": "^7.1.0"
   },
   "scripts": {
-    "start": "craco start",
-    "build": "GENERATE_SOURCEMAP=false craco build",
+    "start": "node init && craco start",
+    "build": "node init && GENERATE_SOURCEMAP=false craco build",
     "test": "craco test",
     "eject": "react-scripts eject"
   },
