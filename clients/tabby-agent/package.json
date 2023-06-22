@@ -11,8 +11,8 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "openapi-codegen": "rimraf ./src/generated  &&  openapi --input ../../website/static/openapi.json --output ./src/generated --client axios --name TabbyApi --indent 2",
-    "dev": "tsup --watch",
-    "build": "tsup"
+    "dev": "node init && tsup --watch",
+    "build": "node init && tsup"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.1",
