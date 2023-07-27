@@ -9,9 +9,9 @@
   "scripts": {
     "openapi-codegen": "rimraf ./src/generated  &&  openapi --input ./openapi/tabby.json --output ./src/generated --client axios --name TabbyApi --indent 2",
     "predev": "yarn openapi-codegen",
-    "dev": "tsup --watch --no-minify --no-treeshake",
+    "dev": "node init && tsup --watch --no-minify --no-treeshake",
     "prebuild": "yarn openapi-codegen",
-    "build": "tsup",
+    "build": "node init && tsup",
     "test:watch": "env TEST_LOG_DEBUG=1 mocha --watch",
     "test": "mocha",
     "lint": "prettier --write ."
