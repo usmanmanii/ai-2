@@ -167,10 +167,10 @@
   },
   "scripts": {
     "prebuild": "cd ../tabby-agent && yarn build",
-    "build": "tsup --minify --treeshake smallest",
+    "build": "node init && tsup --minify --treeshake smallest",
     "watch": "tsup --sourcemap --watch ./ --ignore-watch ./dist --watch ../tabby-agent/dist",
-    "dev": "code --extensionDevelopmentPath=$PWD --disable-extensions && yarn watch",
-    "dev:browser": "vscode-test-web --extensionDevelopmentPath=$PWD --browserType=chromium --port=3000 && yarn watch",
+    "dev": "node init && code --extensionDevelopmentPath=$PWD --disable-extensions && yarn watch",
+    "dev:browser": "node init && vscode-test-web --extensionDevelopmentPath=$PWD --browserType=chromium --port=3000 && yarn watch",
     "lint": "prettier --write .",
     "vscode:prepackage": "yarn build",
     "vscode:package": "vsce package --no-dependencies",
