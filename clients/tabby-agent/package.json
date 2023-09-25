@@ -1,6 +1,6 @@
 {
   "name": "tabby-agent",
-  "version": "0.2.0",
+  "version": "0.3.0-dev",
   "description": "Generic client agent for Tabby AI coding assistant IDE extensions.",
   "repository": "https://github.com/TabbyML/tabby",
   "main": "./dist/index.js",
@@ -8,8 +8,8 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "openapi-codegen": "openapi-typescript ./openapi/tabby.json -o ./src/types/tabbyApi.d.ts",
-    "dev": "tsup --watch --no-minify --no-treeshake",
-    "build": "tsup",
+    "dev": "node init && tsup --watch --no-minify --no-treeshake",
+    "build": "node init && tsup",
     "test:watch": "env TEST_LOG_DEBUG=1 mocha --watch",
     "test": "mocha",
     "lint": "prettier --write ."
