@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install"
+  },
   "private": true,
   "workspaces": [
     "clients/tabby-agent",

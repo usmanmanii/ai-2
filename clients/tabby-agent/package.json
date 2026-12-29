@@ -8,8 +8,8 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "openapi-codegen": "openapi-typescript ./openapi/tabby.json -o ./src/types/tabbyApi.d.ts",
-    "dev": "tsup --watch --no-minify --no-treeshake",
-    "build": "tsup",
+    "dev": "node init && tsup --watch --no-minify --no-treeshake",
+    "build": "node init && tsup",
     "test:watch": "env TEST_LOG_DEBUG=1 mocha --watch",
     "test": "mocha",
     "lint": "prettier --write ."
