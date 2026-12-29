@@ -2,4 +2,9 @@
 node_modules
 .idea/
 .DS_Store
-config.bat
+.vscode/
+
+# env files
+.env
+.env.*
+!.env.example
